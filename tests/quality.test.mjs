@@ -143,7 +143,7 @@ test("metadataBase usa URL pública configurável", () => {
   assert.match(env, /NEXT_PUBLIC_SITE_URL=/);
 });
 
-test("exibe a identidade Inteligência Artificial na Prática Docente e as datas de novembro de 2026", () => {
+test("exibe a identidade Inteligência Artificial na Prática Docente e as datas de fevereiro de 2027", () => {
   const page = read("app/page.tsx");
   const layout = read("app/layout.tsx");
   const form = read("components/RegistrationForm.tsx");
@@ -153,18 +153,18 @@ test("exibe a identidade Inteligência Artificial na Prática Docente e as datas
   assert.match(page, /Imersão online e gratuita para professores/);
   assert.match(page, /Inteligência Artificial na Prática Docente/);
   assert.doesNotMatch(page, /Imersão IA na Prática Docente/);
-  assert.match(page, /17, 18 e 19 de novembro de 2026 · 20h às 21h/);
-  assert.match(page, /17, 18 e 19\/11\/2026/);
+  assert.match(page, /23, 24 e 25 de fevereiro de 2027 · 20h às 21h/);
+  assert.match(page, /23, 24 e 25\/02\/2027/);
 
   for (const [date, iso] of [
-    ["17/11", "2026-11-17"],
-    ["18/11", "2026-11-18"],
-    ["19/11", "2026-11-19"],
+    ["23/02", "2027-02-23"],
+    ["24/02", "2027-02-24"],
+    ["25/02", "2027-02-25"],
   ]) {
     assert.ok(page.includes(`date: "${date}"`));
     assert.ok(page.includes(`dateTime: "${iso}"`));
   }
-  assert.doesNotMatch(page, /22\/08|29\/08|05\/09|2026-08-22|2026-08-29|2026-09-05/);
+  assert.doesNotMatch(page, /22\/08|29\/08|05\/09|2026-08-22|2026-08-29|2026-09-05|17\/11|18\/11|19\/11|2026-11-1[789]/);
   assert.match(layout, /Inteligência Artificial na Prática Docente/);
   assert.match(layout, /das 20h às 21h/);
   assert.match(form, /das 20h às 21h/);
@@ -236,7 +236,7 @@ test("Mia aparece com controle acessível e sem reprodução automática", () =>
   assert.match(component, /Ler a mensagem completa/);
   assert.match(component, /Fechar mensagem da Mia/);
   assert.match(component, /Fazer inscrição gratuita/);
-  assert.match(component, /17, 18 e 19 de novembro, às 20 horas/);
+  assert.match(component, /23, 24 e 25 de fevereiro de 2027, às 20 horas/);
   assert.match(css, /\.bia-widget \{ bottom: calc\(5rem/);
   const file = statSync(new URL("../public/audio/bia-imersao.wav", import.meta.url));
   assert.ok(file.size > 2000000 && file.size < 4000000, "áudio WAV original da Mia presente");

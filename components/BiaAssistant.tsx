@@ -9,7 +9,7 @@ const AUDIO_SOURCE = "/audio/bia-imersao.wav";
 const transcript = [
   "Seus alunos já estão usando Inteligência Artificial. E você? Já está usando essa tecnologia em suas aulas? Ensinar nunca foi tão empolgante!",
   "Eu sou Mia, assistente virtual do professor Sanval Ebert, especialista em Inteligência Artificial e Educação. E tenho um convite especial para você: Imersão IA para Professores!",
-  "Serão três encontros online e gratuitos, nos dias 17, 18 e 19 de novembro, às 20 horas.",
+  "Serão três encontros online e gratuitos, nos dias 23, 24 e 25 de fevereiro de 2027, às 20 horas.",
   "Você vai descobrir como usar a IA para planejar aulas, produzir conteúdos, criar atividades, avaliar a aprendizagem e até desenvolver agentes inteligentes!",
   "Transforme sua prática docente com Inteligência Artificial! Garanta sua participação! Clique em Fazer inscrição gratuita aqui no site.",
   "A educação está mudando. Transforme também a sua prática docente! Clique em Fazer inscrição gratuita!",
@@ -127,6 +127,8 @@ export default function MiaAssistant() {
             <div role="progressbar" aria-label="Progresso da mensagem da Mia" aria-valuemin={0} aria-valuemax={100} aria-valuenow={duration ? Math.min(100, Math.round(currentTime / duration * 100)) : 0} className="h-1.5 overflow-hidden rounded-full bg-blue-100">
               <div className="h-full rounded-full bg-blue-600 transition-[width]" style={{ width: `${duration ? Math.min(100, currentTime / duration * 100) : 0}%` }} />
             </div>
+            {/* O áudio foi gravado para a edição de novembro de 2026; este aviso informa as datas atuais até a nova gravação. */}
+            <p className="rounded-lg bg-blue-50 p-2 text-xs leading-5 text-blue-900">Nova edição: <strong>23, 24 e 25 de fevereiro de 2027</strong>, das 20h às 21h (horário de Brasília). O áudio cita as datas da edição anterior.</p>
             {error && <p className="rounded-lg bg-amber-50 p-2 text-xs text-amber-900" role="alert">{error}</p>}
             <p className="text-xs font-medium text-slate-500" aria-live="polite">{finished ? "Mensagem concluída. Você pode ouvi-la novamente." : playing ? "Mia está falando…" : "A reprodução começa quando você tocar em Ouvir a Mia."}</p>
 

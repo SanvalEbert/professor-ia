@@ -40,8 +40,8 @@ const meetings = [
   {
     number: "01",
     stage: "Compreender",
-    date: "17/11",
-    dateTime: "2026-11-17",
+    date: "23/02",
+    dateTime: "2027-02-23",
     time: "20h às 21h",
     title: "IA na educação: fundamentos e possibilidades",
     text: "Explore usos concretos, limites e cuidados éticos. Esboce uma atividade pedagógica com IA.",
@@ -49,8 +49,8 @@ const meetings = [
   {
     number: "02",
     stage: "Experimentar",
-    date: "18/11",
-    dateTime: "2026-11-18",
+    date: "24/02",
+    dateTime: "2027-02-24",
     time: "20h às 21h",
     title: "Oficina: planejar, criar e avaliar com IA",
     text: "Desenvolva materiais, atividades e critérios de avaliação para sua realidade docente.",
@@ -58,8 +58,8 @@ const meetings = [
   {
     number: "03",
     stage: "Aplicar",
-    date: "19/11",
-    dateTime: "2026-11-19",
+    date: "25/02",
+    dateTime: "2027-02-25",
     time: "20h às 21h",
     title: "Da ideia à aplicação: agentes e autoria docente",
     text: "Experimente agentes de IA e finalize uma proposta de aplicação na sua prática docente.",
@@ -172,7 +172,7 @@ export default function Home() {
               </a>
               <div className="flex items-center gap-3 text-sm font-bold text-slate-600">
                 <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-emerald-50 text-emerald-600"><CalendarDays size={18} /></span>
-                <span>17, 18 e 19 de novembro de 2026 · 20h às 21h</span>
+                <span>23, 24 e 25 de fevereiro de 2027 · 20h às 21h</span>
               </div>
             </div>
             <div className="mt-10 grid max-w-2xl grid-cols-3 gap-3">
@@ -248,7 +248,7 @@ export default function Home() {
             </div>
             <div className="flex flex-wrap items-center gap-x-2 gap-y-1 rounded-2xl border border-blue-200 bg-blue-50 px-4 py-3 text-sm font-bold text-blue-800 shadow-sm sm:rounded-full">
               <CalendarDays size={17} className="shrink-0 text-brand" />
-              <span>17, 18 e 19/11/2026</span>
+              <span>23, 24 e 25/02/2027</span>
               <span className="text-blue-400" aria-hidden="true">·</span>
               <span>20h às 21h</span>
             </div>
@@ -326,7 +326,7 @@ export default function Home() {
           <div className="lg:sticky lg:top-28">
             <p className="font-black uppercase tracking-[.18em] text-blue-200">Inscrição gratuita</p>
             <h2 className="text-balance mt-4 text-4xl font-black md:text-5xl">Dê o próximo passo para transformar a IA em uma aliada da sua prática docente.</h2>
-            <p className="mt-6 text-lg leading-8 text-blue-100">Garanta sua participação na Inteligência Artificial na Prática Docente, de 17 a 19 de novembro de 2026, das 20h às 21h.</p>
+            <p className="mt-6 text-lg leading-8 text-blue-100">Garanta sua participação na Inteligência Artificial na Prática Docente, de 23 a 25 de fevereiro de 2027, das 20h às 21h.</p>
             <div className="mt-8 space-y-4 text-sm font-bold text-blue-50">
               {["Participação gratuita", "Três mentorias de 1h, ao vivo", "Atividades práticas e produção pedagógica", "Cadastro pelo site com confirmação após a inscrição"].map((item) => (
                 <div key={item} className="flex items-center gap-3"><span className="grid h-8 w-8 place-items-center rounded-full bg-white/10"><Check size={16} /></span>{item}</div>

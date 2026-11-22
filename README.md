@@ -4,7 +4,7 @@ Imersão de formação docente online e gratuita, idealizada por **Sanval Ebert*
 
 ## Próxima edição
 
-- **Datas:** 17, 18 e 19 de novembro de 2026 (terça, quarta e quinta-feira).
+- **Datas:** 23, 24 e 25 de fevereiro de 2027 (terça, quarta e quinta-feira).
 - **Horário:** 20h às 21h (horário de Brasília), com 1h de duração por dia.
 - **Formato:** três mentorias online e gratuitas, ao vivo.
 - **Percurso:** compreender, experimentar e aplicar Inteligência Artificial à prática docente.
