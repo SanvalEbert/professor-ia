@@ -260,3 +260,12 @@ test("Mia usa selo ilustrado e botão de convite acessível", () => {
   assert.match(svg, /Mia, personagem da imersão/);
   assert.ok(statSync(new URL("../public/mia-seal.svg", import.meta.url)).size > 1000);
 });
+
+test("encaminha as páginas para o portal, sem redirecionamento permanente", () => {
+  const config = read("next.config.ts");
+  for (const origem of ["/", "/confirmacao", "/politica-de-privacidade"]) {
+    assert.ok(config.includes(`source: "${origem}"`));
+  }
+  assert.match(config, /sanvalebert\.vercel\.app\/ia-para-professores\/imersao\//);
+  assert.doesNotMatch(config, /permanent: true/);
+});
