@@ -266,6 +266,6 @@ test("encaminha as páginas para o portal, sem redirecionamento permanente", () 
   for (const origem of ["/", "/confirmacao", "/politica-de-privacidade"]) {
     assert.ok(config.includes(`source: "${origem}"`));
   }
-  assert.match(config, /sanvalebert\.vercel\.app\/ia-para-professores\/imersao\//);
+  assert.match(config, /sanvalebert\.com\.br\/ia-para-professores\/imersao\//);
   assert.doesNotMatch(config, /permanent: true/);
 });
