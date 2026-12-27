@@ -7,17 +7,17 @@ const nextConfig: NextConfig = {
     return [
       {
         source: "/politica-de-privacidade",
-        destination: "https://sanvalebert.vercel.app/privacidade/",
+        destination: "https://sanvalebert.com.br/privacidade/",
         permanent: false,
       },
       {
         source: "/",
-        destination: "https://sanvalebert.vercel.app/ia-para-professores/imersao/",
+        destination: "https://sanvalebert.com.br/ia-para-professores/imersao/",
         permanent: false,
       },
       {
         source: "/confirmacao",
-        destination: "https://sanvalebert.vercel.app/ia-para-professores/imersao/",
+        destination: "https://sanvalebert.com.br/ia-para-professores/imersao/",
         permanent: false,
       },
     ];
